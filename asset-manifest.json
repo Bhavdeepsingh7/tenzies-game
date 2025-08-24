@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/tenzies-game/static/css/main.2efb2f1f.css",
+    "main.js": "/tenzies-game/static/js/main.247383bc.js",
+    "static/js/453.cd060061.chunk.js": "/tenzies-game/static/js/453.cd060061.chunk.js",
+    "index.html": "/tenzies-game/index.html",
+    "main.2efb2f1f.css.map": "/tenzies-game/static/css/main.2efb2f1f.css.map",
+    "main.247383bc.js.map": "/tenzies-game/static/js/main.247383bc.js.map",
+    "453.cd060061.chunk.js.map": "/tenzies-game/static/js/453.cd060061.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2efb2f1f.css",
+    "static/js/main.247383bc.js"
+  ]
+}
