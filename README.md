@@ -1,70 +1,100 @@
-# Getting Started with Create React App
+# 🎲 Tenzies Game (React)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A fun and interactive dice game built using React where the player must roll the dice until all dice show the same number. Players can hold dice between rolls to strategically reach the winning condition.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🎯 Game Rules
 
-### `npm start`
+- 🎲 Roll all dice
+- 📌 Click on a die to **hold** its value
+- 🔁 Roll again to change only the unheld dice
+- 🏆 You win when **all dice have the same number and are held**
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🚀 Features
 
-### `npm test`
+- Interactive dice rolling
+- Hold/unhold dice functionality
+- Win detection logic
+- Roll counter tracking
+- New game reset button
+- Responsive UI for all screen sizes
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🛠 Tech Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- React.js
+- JavaScript (ES6)
+- CSS
+- Vite / Create React App (depending on setup)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📂 Project Structure
 
-### `npm run eject`
+tenzies-game/
+│
+├── src/
+│ ├── components/
+│ │ └── Die.jsx
+│ ├── App.jsx
+│ └── main.jsx
+├── public/
+└── README.md
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## ⚙️ Setup & Run Locally
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### 🔹 Prerequisites
+- Node.js installed
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 🔹 Installation
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+npm install
+```
 
-### Code Splitting
+Run the App
+```bash
+npm run dev
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+🧠 Concepts Used
 
-### Analyzing the Bundle Size
+React state management using useState
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Conditional rendering
 
-### Making a Progressive Web App
+Component-based architecture
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Event handling
 
-### Advanced Configuration
+Array mapping and immutability
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+🚀 Future Enhancements
 
-### Deployment
+Best score tracking
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Timer-based challenges
 
-### `npm run build` fails to minify
+Animations for dice rolls
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Multiplayer mode
+
+Sound effects
+
+👨‍💻 Author
+
+Bhavdeep Singh
+GitHub: https://github.com/bhavdeepsingh7
+
+LinkedIn: https://www.linkedin.com/in/bhavdeep-singh-69323331b/
+
+⭐ If you enjoyed playing, consider giving this repo a star!
